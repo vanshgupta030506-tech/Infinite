@@ -20,7 +20,11 @@ npm run preview
 
 ## Deploy to GitHub Pages
 
-The GitHub Actions workflow builds the app and publishes the generated `dist` directory when changes are pushed to `main`. In the repository's **Settings → Pages**, set the build and deployment source to **GitHub Actions**. The Vite base path is configured for this repository's `/Infinite/` project page.
+The GitHub Actions workflow builds the app and publishes the generated `dist` directory when changes are pushed to `main`. In the repository's **Settings → Pages**, set the build and deployment source to **GitHub Actions**. The workflow sets `GITHUB_PAGES=true` to use this repository's `/Infinite/` project path.
+
+## Deploy to Vercel
+
+Use the Vite framework preset, `npm run build` as the build command, and `dist` as the output directory. Default builds use `/` as the asset base for root-hosted sites. Leave `GITHUB_PAGES` unset on Vercel.
 
 ## Controls
 
